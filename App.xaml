@@ -1,0 +1,37 @@
+﻿<Application x:Class="RentalSystem.WPF.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:helpers="clr-namespace:RentalSystem.WPF.Helpers"
+             Startup="Application_Startup">
+
+    <Application.Resources>
+        <!-- Конвертер BooleanToVisibility -->
+        <helpers:BooleanToVisibilityConverter x:Key="BooleanToVisibilityConverter"/>
+
+        <!-- Цвета для статусов -->
+        <SolidColorBrush x:Key="AvailableColor" Color="#008D99"/>
+        <SolidColorBrush x:Key="RentedColor" Color="#CCB782"/>
+        <SolidColorBrush x:Key="RepairColor" Color="#FF9800"/>
+        <SolidColorBrush x:Key="WrittenOffColor" Color="#9E9E9E"/>
+        <SolidColorBrush x:Key="ActiveColor" Color="#008D99"/>
+        <SolidColorBrush x:Key="CompletedColor" Color="#4CAF50"/>
+        <SolidColorBrush x:Key="OverdueColor" Color="#F44336"/>
+        <SolidColorBrush x:Key="CancelledColor" Color="#9E9E9E"/>
+
+        <!-- Цвета для кнопок и элементов -->
+        <SolidColorBrush x:Key="PrimaryColor" Color="#008D99"/>
+        <SolidColorBrush x:Key="PrimaryLight" Color="#A7D0D0"/>
+        <SolidColorBrush x:Key="PrimaryDark" Color="#006A73"/>
+        <SolidColorBrush x:Key="AccentColor" Color="#CCB782"/>
+        <SolidColorBrush x:Key="AccentLight" Color="#E6D8B8"/>
+        <SolidColorBrush x:Key="AccentDark" Color="#C4A96A"/>
+        <SolidColorBrush x:Key="SuccessColor" Color="#4CAF50"/>
+        <SolidColorBrush x:Key="ErrorColor" Color="#F44336"/>
+        <SolidColorBrush x:Key="WarningColor" Color="#FF9800"/>
+        <SolidColorBrush x:Key="GrayLight" Color="#F5F5F5"/>
+        <SolidColorBrush x:Key="GrayMedium" Color="#E0E0E0"/>
+        <SolidColorBrush x:Key="GrayDark" Color="#9E9E9E"/>
+        <SolidColorBrush x:Key="TextDark" Color="#212121"/>
+        <SolidColorBrush x:Key="TextLight" Color="#FFFFFF"/>
+    </Application.Resources>
+</Application>

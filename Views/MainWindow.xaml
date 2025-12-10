@@ -1,0 +1,127 @@
+﻿<Window x:Class="RentalSystem.WPF.Views.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Система проката - Главное окно"
+        Height="600"
+        Width="1000"
+        WindowStartupLocation="CenterScreen">
+
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="250"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+
+        <!-- Левое меню -->
+        <Border Grid.Column="0" Background="#008D99">
+            <StackPanel>
+                <!-- Заголовок -->
+                <Border Padding="20" Background="#006A73">
+                    <TextBlock Text="🏢 Система проката"
+                              Foreground="White"
+                              FontSize="20"
+                              FontWeight="Bold"
+                              TextAlignment="Center"/>
+                </Border>
+
+                <!-- Меню -->
+                <StackPanel Margin="0,20,0,0">
+                    <!-- Кнопка Клиенты - только для админа -->
+                    <Button x:Name="ClientsButton"
+                            Content="👥 Клиенты" 
+                            Height="50"
+                            Margin="10,5"
+                            FontSize="16"
+                            Background="#CCB782"
+                            Foreground="White"
+                            FontWeight="SemiBold"/>
+
+                    <!-- Кнопка Профиль - только для пользователя -->
+                    <Button x:Name="ProfileButton"
+                            Content="👤 Профиль"
+                            Height="50"
+                            Margin="10,5"
+                            FontSize="16"
+                            Background="#A7D0D0"
+                            Foreground="White"
+                            FontWeight="SemiBold"
+                            Visibility="Collapsed"/>
+
+                    <Button x:Name="InventoryButton"
+                            Content="📦 Инвентарь"
+                            Height="50"
+                            Margin="10,5"
+                            FontSize="16"
+                            Background="#CCB782"
+                            Foreground="White"
+                            FontWeight="SemiBold"/>
+
+                    <Button x:Name="RentalsButton"
+                            Content="📋 Прокаты"
+                            Height="50"
+                            Margin="10,5"
+                            FontSize="16"
+                            Background="#CCB782"
+                            Foreground="White"
+                            FontWeight="SemiBold"/>
+
+                    <Separator Margin="10" Height="2" Background="#006A73"/>
+
+                    <Button x:Name="LogoutButton"
+                            Content="🚪 Выйти"
+                            Height="50"
+                            Margin="10,20"
+                            FontSize="16"
+                            Background="#006A73"
+                            Foreground="White"
+                            FontWeight="SemiBold"/>
+                </StackPanel>
+
+                <!-- Информация о пользователе -->
+                <Border Margin="10" Padding="10" Background="#006A73" CornerRadius="5">
+                    <StackPanel>
+                        <TextBlock Text="Текущий пользователь:"
+                                  Foreground="#A7D0D0"
+                                  FontSize="12"/>
+                        <TextBlock x:Name="UserNameText"
+                                  Text="Пользователь"
+                                  Foreground="White"
+                                  FontWeight="Bold"
+                                  Margin="0,5,0,0"/>
+                        <TextBlock x:Name="UserRoleText"
+                                  Text="Роль: Пользователь"
+                                  Foreground="#A7D0D0"
+                                  FontSize="10"
+                                  Margin="0,2,0,0"/>
+                    </StackPanel>
+                </Border>
+            </StackPanel>
+        </Border>
+
+        <!-- Правая часть - контент -->
+        <Border Grid.Column="1" Background="#A7D0D0">
+            <Grid>
+                <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center">
+                    <TextBlock Text="🏢" 
+                              FontSize="100"
+                              HorizontalAlignment="Center"
+                              Margin="0,0,0,20"/>
+
+                    <TextBlock x:Name="WelcomeText"
+                              Text="Добро пожаловать в систему проката оборудования!"
+                              FontSize="24"
+                              FontWeight="Bold"
+                              Foreground="#212121"
+                              TextAlignment="Center"
+                              Margin="0,0,0,10"/>
+
+                    <TextBlock x:Name="InstructionsText"
+                              Text="Выберите раздел в меню слева для начала работы"
+                              FontSize="16"
+                              Foreground="#006A73"
+                              TextAlignment="Center"/>
+                </StackPanel>
+            </Grid>
+        </Border>
+    </Grid>
+</Window>
